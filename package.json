@@ -1,0 +1,20 @@
+{
+  "name": "@miracle-tools/geo-auditor",
+  "version": "0.1.0",
+  "description": "MCP server that scores any page for AI-search (GEO) readiness: AI crawler access, llms.txt, sitemap, JSON-LD, FAQ structure, citability and more.",
+  "type": "module",
+  "mcpName": "io.github.VOLTASerena/miracle-geo-auditor",
+  "bin": {
+    "miracle-geo-auditor": "src/mcp-server.js"
+  },
+  "main": "src/mcp-server.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/mcp-server.js",
+    "test": "node test/selftest.mjs"
+  },
+  "keywords": ["mcp", "mcp-server", "geo", "generative-engine-optimization", "ai-search", "seo", "llms-txt", "robots-txt"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.VOLTASerena/miracle-geo-auditor",
+  "title": "Miracle GEO Auditor",
+  "description": "Score any page for AI-search readiness: crawlers, schema, citability.",
+  "repository": { "url": "https://github.com/VOLTASerena/miracle-geo-auditor", "source": "github" },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@miracle-tools/geo-auditor",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
